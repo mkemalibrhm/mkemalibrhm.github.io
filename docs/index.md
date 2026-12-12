@@ -3,26 +3,12 @@ hide:
   - toc
   - navigation
 ---
-<!--
-CHECKLIST FOR THIS PAGE:
-- [ ] Replace [YOUR NAME] with your full name (3 places)
-- [ ] Replace [YOUR JOB TITLE] with your current or target role
-- [ ] Replace [YOUR TAGLINE] with a short phrase describing your focus
-- [ ] Rewrite the About Me paragraph with your own words
-- [ ] Replace assets/images/profile.png with your actual photo (keep the filename or update it below)
-- [ ] Replace assets/images/about.png with your own image (a field photo, map, or workspace shot)
-- [ ] Edit the skill cards to match your actual skills (add, remove, or rename cards as needed)
-- [ ] Update GitHub and LinkedIn links in the Connect section
-- [ ] Add your CV PDF to docs/assets/ and update the filename in the Download CV button
--->
-
-
 
 <div class="hero">
-  <img src="assets/images/profile.png" alt="[YOUR NAME]" class="profile-photo">
-  <h1>[YOUR NAME]</h1>
-  <p><strong>[YOUR JOB TITLE]</strong></p>
-  <p><em>[YOUR TAGLINE — e.g., Turning spatial data into insights | GIS | Remote Sensing | Python]</em></p>
+  <img src="assets/images/profile.png" alt="Muhamad Kemal Ibrahim" class="profile-photo">
+  <h1>Muhamad Kemal Ibrahim</h1>
+  <p><strong>Urban Planner | GIS and Spatial Data Analyst</strong></p>
+  <p><em>Using spatial data and statistics to study land value and urban transit</em></p>
 </div>
 
 ---
@@ -32,20 +18,14 @@ CHECKLIST FOR THIS PAGE:
 <div class="about-section" markdown>
 <div class="about-text" markdown>
 
-[Replace this paragraph with your own bio. Write 3–4 sentences covering: your background and
-what you specialize in, the kinds of problems you work on, the tools and methods you use,
-and what you are currently looking for. Example below:]
+I am an urban planner with a master's degree in Urban and Regional Planning from Universitas Indonesia and a bachelor's degree in Civil Engineering from BINUS. My thesis looked at how the Jabodebek LRT relates to residential land prices in South Jakarta, using hedonic regression and MGWR. I published a paper on the same topic in IJTech (Scopus Q2), and an earlier paper on groundwater and GIS in an IOP proceedings (Scopus, 2023).
 
-I am a geospatial data scientist with a background in remote sensing and machine learning.
-I work on extracting actionable insights from satellite imagery and large spatial datasets
-using Python, Google Earth Engine, and open-source GIS tools. I am passionate about applying
-GeoAI techniques to real-world challenges in land use mapping, climate monitoring, and urban
-planning. I am currently seeking opportunities in [YOUR TARGET ROLE] in [YOUR TARGET LOCATION].
+I mostly work in QGIS and ArcGIS. I am now learning Python with GeoPandas, Git, and SQL with PostGIS so I can move more of my analysis into code. I am looking for entry-level roles in GIS and spatial data analysis, abroad or remote.
 
 </div>
 
 <div class="about-image">
-  <img src="assets/images/about.png" alt="About">
+  <img src="assets/images/about.png" alt="Muhamad Kemal Ibrahim">
 </div>
 
 </div>
@@ -53,8 +33,7 @@ planning. I am currently seeking opportunities in [YOUR TARGET ROLE] in [YOUR TA
 ---
 
 [View My Projects :material-arrow-right:](projects/index.md){ .md-button .md-button--primary }
-[Download CV :material-download:](assets/[YOUR-NAME]-CV.pdf){ .md-button }
-
+[Download CV :material-download:](assets/Muhamad-Kemal-Ibrahim-CV.pdf){ .md-button }
 
 ---
 
@@ -62,61 +41,51 @@ planning. I am currently seeking opportunities in [YOUR TARGET ROLE] in [YOUR TA
 
 <div class="grid cards" markdown>
 
--   :material-layers:{ .lg .middle } **GIS & Remote Sensing**
+-   :material-layers:{ .lg .middle } **GIS and Spatial Analysis**
 
     ---
 
-    - QGIS, ArcGIS Pro, Google Earth Engine
-    - GDAL / OGR, GRASS GIS
-    - Multispectral and SAR image analysis
-    - Cloud Native Geospatial (COG, STAC, Zarr)
+    - QGIS: distance and proximity analysis (used in my thesis)
+    - ArcGIS
+    - Esri MOOC methods (basic level): hot spot analysis, suitability modeling, space-time pattern mining, forest-based regression
 
--   :material-code-braces:{ .lg .middle } **Programming**
-
-    ---
-
-    - Python — GeoPandas, NumPy, Pandas, Matplotlib
-    - R — sf, terra, ggplot2
-    - JavaScript — Leaflet, MapLibre GL
-    - SQL, PostgreSQL + PostGIS
-
--   :material-star-four-points:{ .lg .middle } **Machine Learning & GeoAI**
+-   :material-chart-line:{ .lg .middle } **Spatial Statistics**
 
     ---
 
-    - Supervised classification — Random Forest, XGBoost
-    - Deep learning for image segmentation — U-Net, SAM
-    - scikit-learn, PyTorch, TensorFlow
-    - Object detection in satellite imagery
+    - Hedonic regression and MGWR (thesis and published paper)
+    - Spatial econometrics
+    - Location Quotient and Shift-Share (coursework)
 
--   :material-earth:{ .lg .middle } **Web Mapping & Data**
-
-    ---
-
-    - Leaflet.js, Folium, MapLibre GL JS
-    - Cloud storage — AWS S3, Google Cloud Storage
-    - Data formats — GeoTIFF, GeoParquet, NetCDF
-    - Streamlit for data-driven web apps
-
--   :material-database:{ .lg .middle } **Data & Cloud**
+-   :material-code-braces:{ .lg .middle } **Programming and Data**
 
     ---
 
-    - PostgreSQL + PostGIS
-    - Cloud storage: AWS S3, Google Cloud Storage
-    - Data formats: GeoJSON, GeoTIFF, NetCDF, Zarr, GeoParquet
+    - Python (basic level)
+    - Web scraping: collected more than 3,500 property listings for my thesis
+    - PostgreSQL, PostGIS and SQL (foundational, from a course)
 
--   :material-airplane:{ .lg .middle } **Drone / UAV Data Processing**
+-   :material-city:{ .lg .middle } **Planning Focus**
 
-    - Mission planning and flight operations
-    - Photogrammetry: Agisoft Metashape, OpenDroneMap
-    - Point cloud processing: CloudCompare, PDAL
+    ---
+
+    - Transit-oriented development (TOD)
+    - Land value capture
+    - Urban mobility and regional analysis
+
+-   :material-school:{ .lg .middle } **Learning Now**
+
+    ---
+
+    - GeoPandas for spatial analysis in Python
+    - Git and GitHub
+    - Next: Power BI for dashboards
+
 </div>
-
 
 ---
 
 ## Connect
 
-[GitHub](https://github.com/[YOUR-GITHUB-USERNAME]){ .md-button }
-[LinkedIn](https://linkedin.com/in/[YOUR-LINKEDIN-USERNAME]){ .md-button }
+[GitHub](https://github.com/mkemalibrhm){ .md-button }
+[LinkedIn](https://linkedin.com/in/muhamadkemalibrahim){ .md-button }
