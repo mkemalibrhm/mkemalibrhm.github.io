@@ -19,16 +19,15 @@ A selection of my geospatial projects. Click any card to see the full write-up.
 <div class="grid" markdown>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-project.png)
+![](../assets/images/lrt-tod-map.png)
 
-**[Sample Project](sample-project.md)**
+**[LRT Jabodebek and Residential Land Prices in South Jakarta](lrt-jabodebek.md)**
 
-[YOUR PROJECT DESCRIPTION — one or two sentences: what you did, what data you used,
-and what you found or built.]
+A study of how the Jabodebek LRT relates to residential land prices in South Jakarta, using property listings, a hedonic price model, and MGWR to map land value capture potential around TOD station areas.
 
-`[TOOL 1]` `[TOOL 2]` `[TOOL 3]`
+`QGIS` `MGWR` `SPSS`
 
-[View Project →](sample-project.md){ .md-button }
+[View Project →](lrt-jabodebek.md){ .md-button }
 </div>
 
 <div class="project-card" markdown>
