@@ -3,44 +3,19 @@ hide:
   - toc
   - navigation
 ---
-<!--
-CHECKLIST FOR THIS PAGE:
-- [ ] Replace each [YOUR ...] placeholder with your actual information
-- [ ] Add or remove entries in each section as needed
-- [ ] Remove sections that are not applicable (e.g., Theses, Conference Presentations)
-- [ ] Add DOI or URL links where available
--->
 
 # Publications
 
 ## Journal Articles
 
-1. [YOUR NAME], [CO-AUTHOR NAME], and [CO-AUTHOR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
-
-2. [YOUR NAME] and [CO-AUTHOR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
-
-3. [YOUR NAME] ([YEAR]). "[Your paper title here]." *[Journal Name]*, [Volume] [Issue], [Page range]. [DOI link or URL]
-
----
+1. Ibrahim, M. K., Sari, M., Gunawan, Zulkarnain, S. H., and Fatt, C. C. (2026). "Land Value Capture Potential of Jakarta's LRT: Early Post-Operational Evidence from Residential Property Prices in TOD Zones." International Journal of Technology, 17 (1), 219-234. https://doi.org/10.14716/ijtech.v17i1.8024
 
 ## Conference Papers & Presentations
 
-1. [YOUR NAME] and [CO-AUTHOR NAME] ([YEAR]). "[Your presentation title]." *[Conference Name]*, [City, Country].
-
-2. [YOUR NAME] ([YEAR]). "[Your presentation title]." *[Conference Name]*, [City, Country].
-
----
+1. Ibrahim, M. K. (2025). "Land Value Capture Potential of Jakarta's LRT: Post-Operational Evidence from Residential Property Prices in TOD Zones." International Conference on Innovations for Smart Cities, Urban Mobility, and Sustainable Infrastructure (ICUS 2025), Depok, Indonesia.
+2. Ibrahim, M. K., Wijayanti, Y., Siek, M., and Adi, W. A. (2023). "A GIS-based analysis of groundwater manganese and nitrate concentration for sustainable water supply." IOP Conference Series: Earth and Environmental Science, 1169, 012027. https://doi.org/10.1088/1755-1315/1169/1/012027
 
 ## Theses
 
-- [YOUR NAME] ([YEAR]). *[Your thesis title]*. [Degree type] thesis. [University Name].
-
----
-
-## Reports & Technical Documents
-
-- [YOUR NAME] et al. ([YEAR]). *[Report title]*. [Organization Name]. [URL or DOI if available]
-
----
-
-*For citation counts and a full list, see [Google Scholar](https://scholar.google.com) or [ResearchGate](https://www.researchgate.net).*
+- Ibrahim, M. K. (2025). The Relationship Between the Existence of Jabodebek LRT and Residential Land Prices in South Jakarta: A Hedonic Price and MGWR Approach in the Context of TOD Strategy and Land Value Capture. Master's thesis. University of Indonesia.
+- Ibrahim, M. K. (2022). Analysis of Groundwater Quality In Conservation Area (Case Study Of Sleman Regency, Yogyakarta). Bachelor's thesis. BINUS University.
